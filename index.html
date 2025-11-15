@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Semantic HTML Demo</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="container">
+            <h1 class="site-title">Semantic HTML Demo</h1>
+            <p class="tagline">Using header, nav, main, section, article, aside, and footer</p>
+        </div>
+        <nav class="site-nav" aria-label="Primary">
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#articles">Articles</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="hero">
+            <div class="container">
+                <h2>Welcome</h2>
+                <p>This page demonstrates semantic HTML elements used to structure content clearly and accessibly.</p>
+            </div>
+        </section>
+
+        <section id="about" class="about container">
+            <h2>About This Page</h2>
+            <p>This simple layout uses semantic tags to provide meaningful landmarks for users and assistive
+                technologies.</p>
+        </section>
+
+        <div class="container layout">
+            <section id="articles" class="content">
+                <h2>Articles</h2>
+
+                <article>
+                    <h3>Semantic Elements</h3>
+                    <p>Semantic HTML elements describe their meaning both to the browser and the developer. They improve
+                        accessibility and SEO.</p>
+                </article>
+
+                <article>
+                    <h3>Structure Matters</h3>
+                    <p>Using `section`, `article`, `aside`, and other landmarks helps screen readers and search engines
+                        navigate your content.</p>
+                </article>
+            </section>
+
+            <aside class="sidebar">
+                <h2>Sidebar</h2>
+                <p>Useful links and extra information can go here.</p>
+                <ul>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#articles">Articles</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </aside>
+        </div>
+
+        <section id="contact" class="contact container">
+            <h2>Contact</h2>
+            <p>If you were building this into a site, this section would include a contact form or contact details.</p>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <p>&copy; 2025 Semantic HTML Demo — Built for class activity</p>
+            <nav aria-label="Footer">
+                <ul>
+                    <li><a href="#home">Top</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </footer>
+</body>
+
+</html>

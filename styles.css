@@ -1,0 +1,141 @@
+/* Basic styles for the Semantic HTML demo */
+:root {
+    --accent: #2b6cb0;
+    --muted: #6b7280;
+    --bg: #f7fafc
+}
+
+* {
+    box-sizing: border-box
+}
+
+html,
+body {
+    height: 100%;
+    margin: 0;
+    font-family: Segoe UI, Roboto, Arial, sans-serif;
+    background: var(--bg);
+    color: #111
+}
+
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 1rem
+}
+
+.site-header {
+    background: linear-gradient(90deg, var(--accent), #4c6ef5);
+    color: white;
+    padding: 0.5rem 0
+}
+
+.site-title {
+    margin: 0;
+    padding: 0.4rem 0;
+    font-size: 1.4rem
+}
+
+.tagline {
+    margin: 0;
+    font-size: 0.9rem;
+    opacity: 0.9
+}
+
+.site-nav ul {
+    display: flex;
+    gap: 1rem;
+    list-style: none;
+    margin: 0;
+    padding: 0.6rem 1rem
+}
+
+.site-nav a {
+    color: white;
+    text-decoration: none;
+    padding: 0.25rem 0.4rem;
+    border-radius: 4px
+}
+
+.site-nav a:hover {
+    background: rgba(255, 255, 255, 0.08)
+}
+
+.hero {
+    background: white;
+    border-bottom: 1px solid #e6edf8;
+    padding: 2rem 0;
+    margin-bottom: 1rem
+}
+
+.about,
+.contact {
+    background: white;
+    padding: 1rem;
+    margin-bottom: 1rem;
+    border-radius: 6px
+}
+
+.layout {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 1rem;
+    align-items: start;
+    margin-bottom: 1rem
+}
+
+.content article {
+    background: #fff;
+    padding: 1rem;
+    border-radius: 6px;
+    margin-bottom: 0.75rem;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04)
+}
+
+.sidebar {
+    background: #fff;
+    padding: 1rem;
+    border-radius: 6px
+}
+
+.sidebar ul {
+    padding-left: 1rem
+}
+
+.site-footer {
+    background: #111827;
+    color: #e6edf8;
+    padding: 1rem 0;
+    margin-top: 1rem
+}
+
+.site-footer p {
+    margin: 0
+}
+
+.site-footer ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    gap: 1rem
+}
+
+.site-footer a {
+    color: var(--muted);
+    text-decoration: none
+}
+
+@media (max-width:800px) {
+    .site-nav ul {
+        flex-wrap: wrap
+    }
+
+    .layout {
+        grid-template-columns: 1fr
+    }
+
+    .site-title {
+        font-size: 1.2rem
+    }
+}
